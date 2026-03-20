@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>St. Paul's Hospital | Doctors & Specialists</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-wrapper">
+                    <!-- text on top, logo image below -->
+                        <img src="images/logo.png" alt="St. Paul's Hospital Logo">
+                    <div class="header-title">
+                        <h1>ST. PAUL'S HOSPITAL</h1>
+                        <p>Millennium Medical College</p>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html" class="active">Doctors</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Added dark mode toggle to header -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section>
+            <h2>Our World-Class Medical Specialists</h2>
+            <p>
+                Meet our internationally trained doctors who are committed to providing
+                world-class medical care with compassion and excellence across all departments.
+            </p>
+        </section>
+
+                <section class="excellence-grid">
+    <div class="excellence-card">
+        <div class="icon">🎓</div>
+        <h3>Internationally Trained</h3>
+        <p>Our specialists hold certifications from top medical boards in Europe, North America, and Asia.</p>
+    </div>
+    <div class="excellence-card">
+        <div class="icon">🔬</div>
+        <h3>Research-Driven</h3>
+        <p>As a Millennium Medical College, our doctors lead cutting-edge clinical trials and medical research.</p>
+    </div>
+    <div class="excellence-card">
+        <div class="icon">🤝</div>
+        <h3>Multidisciplinary Approach</h3>
+        <p>We use a team-based approach, ensuring you get input from multiple specialists for complex cases.</p>
+    </div>
+</section>
+
+
+    <!-- SEARCH & FILTER SECTION -->
+    <section class="doctors-search-box">
+        <div class="search-header">
+            <span class="badge">Expert Medical Staff</span>
+            <h2>Find the Right Specialist</h2>
+            <p>Our team includes 2,800+ medical professionals trained in the world's leading institutions.</p>
+        </div>
+        
+        <div class="search-ui">
+            <div class="search-input-wrapper">
+                <span class="search-emoji">🔍</span>
+                <input type="text" id="doctorSearch" placeholder="Search by doctor name or expertise...">
+            </div>
+            <!-- Filter Dropdown -->
+            <select id="deptFilter" class="filter-select">
+                <option value="all">All Departments</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="Orthopedics">Orthopedics</option>
+                <option value="Oncology">Oncology</option>
+                <option value="Obstetrics">Obstetrics & Gynecology</option>
+                <option value="Emergency">Emergency Medicine</option>
+                <option value="InternalMedicine">Internal Medicine</option>
+                <option value="Ophthalmology">Ophthalmology</option>
+                <option value="Dentistry">Dentistry</option>
+                <option value="Psychiatry">Psychiatry</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- DOCTOR CARDS GRID -->
+    <div id="doctorGrid" class="doctor-grid-container">
+        <!-- Cards will be generated here by JavaScript -->
+    </div>
+
+        <section class="cta-banner">
+    <div class="cta-content">
+        <h2>Ready to Consult with a Specialist?</h2>
+        <p>Book your appointment online today and skip the waiting room.</p>
+        <div class="cta-buttons">
+            <a href="appointment.html" class="btn">Book Appointment Now</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Reception</a>
+        </div>
+    </div>
+</section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            <strong>St. Paul's Hospital</strong> · Gulele Sub-City, Addis Ababa, Ethiopia
+        </p>
+        <p>
+            24/7 Emergency: <strong>911</strong> · Email: info@sphmmc.edu.et · Phone: +251 112 75 01 25
+        </p>
+        <p>
+            Student Project – INSY3081 Internet Programming · &copy; 2025
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Paul's Hospital | Emergency & Help Center</title>
+    <meta name="description" content="Emergency medical information, first-aid tips, and 24/7 emergency contact. Call 911 for life-threatening conditions.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-wrapper">
+                    <!-- text on top, logo image below -->
+                        <img src="images/logo.png" alt="St. Paul's Hospital Logo">
+                    <div class="header-title">
+                        <h1>ST. PAUL'S HOSPITAL</h1>
+                        <p>Millennium Medical College</p>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html" class="active">Emergency</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <section class="emergency-notice">
+            <h2>Medical Emergency?</h2>
+            <p>
+                If you or someone else is experiencing a life-threatening condition,
+                seek immediate medical attention at St. Paul's Hospital Emergency Department.
+            </p>
+            <span class="emergency-hotline">📞 911</span>
+        </section>
+
+        <!-- FIRST-AID TIPS -->
+        <section>
+            <h2>Common Emergency First-Aid Tips</h2>
+            <p style="margin-bottom: 1.5rem;">Know what to do in common emergency situations before professional help arrives.</p>
+
+            <div class="card-grid">
+                
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Severe Bleeding</h3>
+                        <ul style="text-align: left;">
+                            <li>Apply firm, direct pressure to the wound with a clean cloth</li>
+                            <li>If blood soaks through, add more cloth on top</li>
+                            <li>Elevate the injured area above heart level if possible</li>
+                            <li>Call emergency services immediately</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Burns</h3>
+                        <ul style="text-align: left;">
+                            <li>Stop the burning process and remove from source</li>
+                            <li>Cool with running cool water for 10+ minutes</li>
+                            <li>Cover with clean, non-stick bandage</li>
+                            <li>Do NOT apply ice, butter, or ointments</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Choking</h3>
+                        <ul style="text-align: left;">
+                            <li>Perform back blows and abdominal thrusts (Heimlich)</li>
+                            <li>For infants: back slaps and chest thrusts only</li>
+                            <li>If person becomes unresponsive, start CPR</li>
+                            <li>Call emergency services immediately</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Broken Bones & Sprains</h3>
+                        <ul style="text-align: left;">
+                            <li>Immobilize the injured area</li>
+                            <li>Do NOT try to straighten the bone</li>
+                            <li>Apply cold packs to reduce swelling</li>
+                            <li>Seek medical assistance immediately</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Nosebleeds</h3>
+                        <ul style="text-align: left;">
+                            <li>Sit upright and lean forward slightly</li>
+                            <li>Pinch soft part of nostrils for 10-15 minutes</li>
+                            <li>If bleeding continues after 20 minutes, seek help</li>
+                            <li>Avoid lying down or tilting head back</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-content">
+                        <h3>Heatstroke</h3>
+                        <ul style="text-align: left;">
+                            <li>Move person to cool place</li>
+                            <li>Remove excess clothing</li>
+                            <li>Cool with wet cloths and fans</li>
+                            <li>Give sips of water if conscious</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CPR INSTRUCTIONS -->
+        <section style="background-color: var(--off-white); padding: 2rem; border-radius: 12px;">
+            <h2>Basic CPR Steps</h2>
+            <p><strong>Note:</strong> This is for informational purposes only. We recommend taking a certified CPR training course.</p>
+            <ol style="line-height: 2; margin-left: 2rem;">
+                <li>Check responsiveness and breathing</li>
+                <li>Call emergency services immediately (911)</li>
+                <li>Begin chest compressions (100-120 per minute, 2 inches deep)</li>
+                <li>Provide rescue breaths if trained (30 compressions : 2 breaths)</li>
+                <li>Continue until help arrives or person shows signs of life</li>
+            </ol>
+        </section>
+
+        <!-- STROKE SIGNS -->
+        <section style="background-color: var(--off-white); padding: 2rem; border-radius: 12px;">
+            <h2>Recognizing Stroke (FAST)</h2>
+            <p>Time is critical in stroke cases. Remember FAST:</p>
+            <ul style="line-height: 2; margin-left: 2rem; font-size: 1.1rem;">
+                <li><strong>F</strong> – Face drooping (one side of face droops or is numb)</li>
+                <li><strong>A</strong> – Arm weakness (one arm is weak or numb)</li>
+                <li><strong>S</strong> – Speech difficulty (speech is slurred or hard to understand)</li>
+                <li><strong>T</strong> – Time to call emergency services (every second counts!)</li>
+            </ul>
+        </section>
+
+        <!-- WHAT TO DO NEXT -->
+        <section>
+            <h2>What To Do When You Arrive</h2>
+            <p>
+                Upon arrival at St. Paul's Hospital, proceed directly to the Emergency Department entrance located at the main building.
+                Our emergency staff are available 24/7 to assist you with any medical emergency.
+                Bring any medications you're taking, medical records, and identification if available.
+            </p>
+        </section>
+
+        <!-- DISCLAIMER -->
+        <section style="border: 2px solid var(--warning-amber); padding: 1.5rem; border-radius: 12px;">
+            <p style="margin: 0;">
+                <strong>Disclaimer:</strong>
+                This information is provided for educational purposes only
+                and does not replace professional medical advice, diagnosis, or treatment.
+                Always seek the advice of qualified healthcare providers in emergencies.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            <strong>St. Paul's Hospital</strong> · Gulele Sub-City, Addis Ababa, Ethiopia
+        </p>
+        <p>
+            24/7 Emergency: <strong>911</strong> · Email: info@sphmmc.edu.et · Phone: +251 112 75 01 25
+        </p>
+        <p>
+            Student Project – INSY3081 Internet Programming · &copy; 2025
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

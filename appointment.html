@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>St. Paul's Hospital | Book an Appointment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-wrapper">
+                    <!-- text on top, logo image below -->
+                        <img src="images/logo.png" alt="St. Paul's Hospital Logo">
+                    <div class="header-title">
+                        <h1>ST. PAUL'S HOSPITAL</h1>
+                        <p>Millennium Medical College</p>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="appointment.html" class="active">Book Appointment</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <section>
+            <h2>Book Your Appointment</h2>
+            <p>
+                Schedule your appointment with St. Paul's Hospital's world-class specialized doctors.
+                Please fill in the form below with accurate information.
+            </p>
+        </section>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="success-message">
+            <strong>✓ Success!</strong><br>
+            Your appointment has been booked successfully.
+            You will receive a confirmation SMS and email shortly.
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" class="loading-spinner"></div>
+
+        <!-- APPOINTMENT FORM -->
+        <form id="appointmentForm">
+
+            <!-- STEP 1: PATIENT INFORMATION -->
+            <fieldset>
+                <legend>Patient Information</legend>
+
+                <label for="fullname">Full Name: <span style="color: red;">*</span></label>
+                <input type="text" id="fullname" name="fullname" required>
+                <span id="fullnameError" class="error-message">Full name is required</span>
+
+                <label for="email">Email Address: <span style="color: red;">*</span></label>
+                <input type="email" id="email" name="email" required>
+                <span id="emailError" class="error-message">Valid email is required</span>
+
+                <label for="phone">Phone Number: <span style="color: red;">*</span></label>
+                <input type="tel" id="phone" name="phone" required>
+                <span id="phoneError" class="error-message">Valid phone number is required</span>
+
+                <label for="age">Age: <span style="color: red;">*</span></label>
+                <input type="number" id="age" name="age" min="1" max="120" required>
+                <span id="ageError" class="error-message">Valid age is required</span>
+
+                <label>Gender: <span style="color: red;">*</span></label>
+                <input type="radio" name="gender" value="male" required> Male
+                <input type="radio" name="gender" value="female"> Female
+            </fieldset>
+
+            <!-- STEP 2: Dynamic Department & Doctor Selection -->
+            <fieldset>
+                <legend>Department & Doctor Selection</legend>
+
+                <label for="departmentSelect">Select Department: <span style="color: red;">*</span></label>
+                <select id="departmentSelect" name="department" required onchange="updateDoctorsList()">
+                    <option value="" disabled selected>-- Choose a Department --</option>
+                    <option value="Cardiology">Cardiology & Cardiac Surgery</option>
+                    <option value="Neurology">Neurology & Neurosurgery</option>
+                    <option value="Pediatrics">Pediatrics & Child Health</option>
+                    <option value="Orthopedics">Orthopedics & Trauma</option>
+                    <option value="Oncology">Oncology & Radiotherapy</option>
+                    <option value="Obstetrics">Obstetrics & Gynecology</option>
+                    <option value="Emergency">Emergency Medicine</option>
+                    <option value="InternalMedicine">Internal Medicine</option>
+                    <option value="Ophthalmology">Ophthalmology</option>
+                    <option value="Dentistry">Dentistry & Maxillofacial Surgery</option>
+                    <option value="Psychiatry">Psychiatry & Mental Health</option>
+                </select>
+                <span id="departmentError" class="error-message">Please select a department</span>
+
+                <label for="doctorSelect">Select Doctor: <span style="color: red;">*</span></label>
+                <select id="doctorSelect" name="doctor" required>
+                    <option value="" disabled selected>-- First select a department --</option>
+                </select>
+                <span id="doctorError" class="error-message">Please select a doctor</span>
+
+                <label for="reason">Reason for Visit:</label>
+                <textarea id="reason" name="reason" rows="4" placeholder="Describe your symptoms or reason for visit"></textarea>
+            </fieldset>
+
+            <!-- STEP 3: DATE & TIME -->
+            <fieldset>
+                <legend>Appointment Date & Time</legend>
+
+                <label for="date">Preferred Date: <span style="color: red;">*</span></label>
+                <input type="date" id="date" name="date" required>
+                <span id="dateError" class="error-message">Please select a future date</span>
+
+                <label for="time">Preferred Time: <span style="color: red;">*</span></label>
+                <select id="time" name="time" required>
+                    <option value="">-- Select a time --</option>
+                    <option>08:00 AM</option>
+                    <option>09:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>01:00 PM</option>
+                    <option>02:00 PM</option>
+                    <option>03:00 PM</option>
+                    <option>04:00 PM</option>
+                </select>
+                <span id="timeError" class="error-message">Please select a time</span>
+            </fieldset>
+
+            <!-- STEP 4: CONFIRMATION -->
+            <fieldset>
+                <legend>Confirmation</legend>
+
+                <input type="checkbox" id="confirmBox" required>
+                <label for="confirmBox" style="display: inline; margin-bottom: 0;">
+                    I confirm that the information provided is accurate and I agree to the terms.
+                </label>
+
+                <br><br>
+
+                <button type="submit" class="btn">Confirm Appointment</button>
+                <button type="reset" class="btn btn-secondary">Clear Form</button>
+            </fieldset>
+
+        </form>
+
+        <!-- Appointment Summary (hidden by default) -->
+        <section id="appointmentSummary" style="display: none; margin-top: 2rem; background-color: var(--off-white); padding: 1.5rem; border-radius: 12px;">
+            <h3>Appointment Summary</h3>
+            <table>
+                <tr>
+                    <th>Patient Name</th>
+                    <td id="summaryName">-</td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td id="summaryEmail">-</td>
+                </tr>
+                <tr>
+                    <th>Phone</th>
+                    <td id="summaryPhone">-</td>
+                </tr>
+                <tr>
+                    <th>Department</th>
+                    <td id="summaryDepartment">-</td>
+                </tr>
+                <tr>
+                    <th>Doctor</th>
+                    <td id="summaryDoctor">-</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td id="summaryDate">-</td>
+                </tr>
+                <tr>
+                    <th>Time</th>
+                    <td id="summaryTime">-</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            <strong>St. Paul's Hospital</strong> · Gulele Sub-City, Addis Ababa, Ethiopia
+        </p>
+        <p>
+            24/7 Emergency: <strong>911</strong> · Email: info@sphmmc.edu.et · Phone: +251 112 75 01 25
+        </p>
+        <p>
+            Student Project – INSY3081 Internet Programming · &copy; 2025
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

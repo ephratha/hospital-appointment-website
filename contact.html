@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Paul's Hospital | Contact Us</title>
+    <meta name="description" content="Get in touch with St. Paul's Hospital. Contact information, feedback form, and location map.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-wrapper">
+                    <!-- text on top, logo image below -->
+                        <img src="images/logo.png" alt="St. Paul's Hospital Logo">
+                    <div class="header-title">
+                        <h1>ST. PAUL'S HOSPITAL</h1>
+                        <p>Millennium Medical College</p>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+   <main class="fade-in">
+    <section>
+        <h2>Contact St. Paul's Hospital</h2>
+        <p>We are here to assist you 24/7. Reach out to us via any of the channels below.</p>
+    </section>
+
+    <!-- NEW TOP GRID: Info on Left, Map on Right -->
+    <div class="contact-top-grid">
+        
+        <!-- CONTACT INFO COLUMN -->
+        <div class="contact-details-card">
+            <div class="info-group emergency">
+                <h3>🚨 Emergency (24/7)</h3>
+                <p class="emergency-number">911</p>
+            </div>
+
+            <div class="info-group">
+                <h3>📍 Location</h3>
+                <p>Gulele Sub-City, Swaziland St.<br>Addis Ababa, Ethiopia</p>
+            </div>
+
+            <div class="info-group">
+                <h3>📞 Phone & Email</h3>
+                <p><strong>General:</strong> +251 112 75 01 25</p>
+                <p><strong>Email:</strong> info@sphmmc.edu.et</p>
+            </div>
+
+            <div class="info-group">
+                <h3>⏰ Operating Hours</h3>
+                <p>Hospital: 24 Hours</p>
+                <p>Admin Office: Mon-Fri (8:30 AM - 5:30 PM)</p>
+            </div>
+        </div>
+
+        <!-- MAP COLUMN -->
+        <div class="contact-map-wrapper">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.1660093411356!2d38.728565499999995!3d9.048617400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b88afe0282569%3A0xdc11a3fc3a34debf!2sSt.%20Paul&#39;s%20Hospital%2C%20Ethiopia!5e0!3m2!1sen!2set!4v1767281351722!5m2!1sen!2set"
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- MESSAGE FORM BELOW -->
+    <section class="contact-form-container">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm">
+            <div class="form-row">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+            </div>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="How can we help you?" rows="5"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+</main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            <strong>St. Paul's Hospital</strong> · Gulele Sub-City, Addis Ababa, Ethiopia
+        </p>
+        <p>
+            24/7 Emergency: <strong>911</strong> · Email: info@sphmmc.edu.et · Phone: +251 112 75 01 25
+        </p>
+        <p>
+            Student Project – INSY3081 Internet Programming · &copy; 2025
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>St. Paul's Hospital | Medical Departments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <a href="index.html" class="logo-wrapper">
+                    <!-- text on top, logo image below -->
+                        <img src="images/logo.png" alt="St. Paul's Hospital Logo">
+                    <div class="header-title">
+                        <h1>ST. PAUL'S HOSPITAL</h1>
+                        <p>Millennium Medical College</p>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html" class="active">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Our Specialized Departments</h2>
+            <p>
+                St. Paul's Hospital operates 30+ specialized departments staffed with internationally trained expert physicians
+                and equipped with cutting-edge medical technology providing world-class healthcare.
+            </p>
+        </section>
+
+           <section class="card-grid">
+
+            <article class="card dept-card">
+                <img src="images/cardiology.jpg" alt="Cardiology Department">
+                <div class="card-content">
+                    <h3>Cardiology & Cardiac Surgery</h3>
+                    <p>Advanced diagnosis and treatment of heart diseases, arrhythmias, and cardiovascular conditions with world-class cardiac surgery.</p>
+                    <div class="dept-features">
+                        <span class="feature">🏥 Catheterization Lab</span>
+                        <span class="feature">🔬 ECG & Holter Monitoring</span>
+                        <span class="feature">⚕️ Open Heart Surgery</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/neurology.jpg" alt="Neurology Department">
+                <div class="card-content">
+                    <h3>Neurology & Neurosurgery</h3>
+                    <p>Specialized care for brain disorders, spinal conditions, epilepsy, and neurological emergencies with advanced neurosurgical capabilities.</p>
+                    <div class="dept-features">
+                        <span class="feature">🧠 Neuro ICU</span>
+                        <span class="feature">⚕️ Brain Surgery</span>
+                        <span class="feature">🔬 Advanced Imaging</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/pediatrics.jpg" alt="Pediatrics Department">
+                <div class="card-content">
+                    <h3>Pediatrics & Child Health</h3>
+                    <p>Comprehensive healthcare for infants, children, and adolescents with specialized neonatal intensive care and pediatric surgery.</p>
+                    <div class="dept-features">
+                        <span class="feature">👶 Neonatal ICU</span>
+                        <span class="feature">🏥 Pediatric Ward</span>
+                        <span class="feature">⚕️ Child Surgery</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/orthopedics.jpg" alt="Orthopedics Department">
+                <div class="card-content">
+                    <h3>Orthopedics & Trauma</h3>
+                    <p>Treatment for fractures, orthopedic injuries, trauma, and musculoskeletal disorders with advanced joint replacement surgery.</p>
+                    <div class="dept-features">
+                        <span class="feature">🦴 Trauma Center</span>
+                        <span class="feature">🏥 Joint Replacement</span>
+                        <span class="feature">⚕️ Sports Medicine</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/Oncology.png" alt="Oncology Department">
+                <div class="card-content">
+                    <h3>Oncology & Radiotherapy</h3>
+                    <p>Comprehensive cancer treatment with modern chemotherapy, radiotherapy, immunotherapy, and targeted cancer therapies.</p>
+                    <div class="dept-features">
+                        <span class="feature">⚛️ Linear Accelerator</span>
+                        <span class="feature">🔬 Chemotherapy Unit</span>
+                        <span class="feature">🧬 Immunotherapy</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/obstetrics.png" alt="Obstetrics Department">
+                <div class="card-content">
+                    <h3>Obstetrics & Gynecology</h3>
+                    <p>Maternal and child health services including prenatal care, safe delivery, gynecological treatments, and reproductive health.</p>
+                    <div class="dept-features">
+                        <span class="feature">🤰 Maternity Ward</span>
+                        <span class="feature">👶 Delivery Suites</span>
+                        <span class="feature">⚕️ High-Risk Obstetrics</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/emergency.jpg" alt="Emergency Department">
+                <div class="card-content">
+                    <h3>Emergency Medicine</h3>
+                    <p>24/7 emergency services for acute medical, surgical, and trauma conditions with rapid response teams and advanced life support.</p>
+                    <div class="dept-features">
+                        <span class="feature">🚑 24/7 Coverage</span>
+                        <span class="feature">⚡ Trauma Center</span>
+                        <span class="feature">🏥 Critical Care</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/laboratory.jpg" alt="Laboratory Department">
+                <div class="card-content">
+                    <h3>Laboratory Services</h3>
+                    <p>Advanced laboratory diagnostics with rapid testing, blood work, pathology services, and specialized molecular diagnostics.</p>
+                    <div class="dept-features">
+                        <span class="feature">🔬 Modern Equipment</span>
+                        <span class="feature">⏱️ Quick Results</span>
+                        <span class="feature">🧬 Molecular Testing</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/internal medicine.png" alt="Internal Medicine">
+                <div class="card-content">
+                    <h3>Internal Medicine</h3>
+                    <p>Comprehensive adult medicine for complex medical conditions, chronic diseases, and multi-system disorders.</p>
+                    <div class="dept-features">
+                        <span class="feature">🏥 Inpatient Care</span>
+                        <span class="feature">⚕️ Chronic Disease</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/Ophthalmology,.png" alt="Ophthalmology">
+                <div class="card-content">
+                    <h3>Ophthalmology</h3>
+                    <p>Complete eye care services including cataract surgery, retinal treatments, and laser vision correction.</p>
+                    <div class="dept-features">
+                        <span class="feature">👁️ Eye Surgery</span>
+                        <span class="feature">🔬 Laser Treatment</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/denstist.png" alt="Dentistry">
+                <div class="card-content">
+                    <h3>Dentistry & Maxillofacial Surgery</h3>
+                    <p>Complete dental care including preventive dentistry, oral surgery, and maxillofacial reconstructive procedures.</p>
+                    <div class="dept-features">
+                        <span class="feature">🦷 Dental Surgery</span>
+                        <span class="feature">⚕️ Maxillofacial</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card dept-card">
+                <img src="images/Psychiatry.png" alt="Psychiatry">
+                <div class="card-content">
+                    <h3>Psychiatry & Mental Health</h3>
+                    <p>Comprehensive mental health services including counseling, psychiatric treatment, and addiction therapy.</p>
+                    <div class="dept-features">
+                        <span class="feature">🧠 Mental Health</span>
+                        <span class="feature">⚕️ Addiction Care</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            <strong>St. Paul's Hospital</strong> · Gulele Sub-City, Addis Ababa, Ethiopia
+        </p>
+        <p>
+            24/7 Emergency: <strong>911</strong> · Email: info@sphmmc.edu.et · Phone: +251 112 75 01 25
+        </p>
+        <p>
+            Student Project – INSY3081 Internet Programming · &copy; 2025
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
