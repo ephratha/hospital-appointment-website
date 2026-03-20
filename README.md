@@ -46,5 +46,10 @@ The system focuses on usability, structured navigation and interactive features 
 
 ---
 
+## Live Demo
+https://ephratha.github.io/hospital-appointment-website/
+
+---
+
 ## Purpose
 This project demonstrates how web interfaces can improve healthcare service accessibility and user experience through structured design and interactive features.
